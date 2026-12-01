@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prachi | Business Analytics Portfolio</title>
+<meta name="description" content="Portfolio of Prachi, MBA Business Analytics student at Lovely Professional University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f4f6f9;
+    --text: #1c2430;
+    --muted: #55606e;
+    --accent: #1f3a5f;
+    --line: #d9dfe7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12171f;
+      --surface: #1a212b;
+      --text: #e8ecf1;
+      --muted: #a3adba;
+      --accent: #8fb3e0;
+      --line: #2b3441;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+  header.site {
+    border-bottom: 1px solid var(--line);
+    position: sticky; top: 0; background: var(--bg); z-index: 5;
+  }
+  header.site .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; gap: 8px; }
+  .brand { font-family: "Source Serif 4", Georgia, serif; font-weight: 700; font-size: 1.15rem; color: var(--text); text-decoration: none; }
+  nav a { margin-left: 18px; text-decoration: none; color: var(--muted); font-size: .95rem; font-weight: 500; }
+  nav a:hover { color: var(--accent); }
+
+  .hero { padding: 64px 0 48px; }
+  .hero .wrap { display: grid; grid-template-columns: 200px 1fr; gap: 40px; align-items: center; }
+  .photo {
+    width: 200px; height: 200px; border-radius: 50%;
+    object-fit: cover; background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  h1 { font-family: "Source Serif 4", Georgia, serif; font-size: 2.6rem; line-height: 1.15; margin: 0 0 8px; }
+  .role { color: var(--accent); font-weight: 600; margin: 0 0 16px; }
+  .intro { color: var(--muted); max-width: 60ch; margin: 0 0 24px; }
+  .btn {
+    display: inline-block; padding: 10px 20px; border-radius: 4px;
+    background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600; margin-right: 10px;
+  }
+  .btn.alt { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+
+  section { padding: 48px 0; border-top: 1px solid var(--line); }
+  h2 { font-family: "Source Serif 4", Georgia, serif; font-size: 1.6rem; margin: 0 0 24px; }
+  h3 { font-size: 1.05rem; margin: 0 0 2px; }
+  .meta { color: var(--muted); font-size: .92rem; margin: 0 0 8px; }
+
+  .entry { margin-bottom: 26px; }
+  .entry:last-child { margin-bottom: 0; }
+
+  .skills { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0; list-style: none; }
+  .skills li { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 6px 14px; font-size: .95rem; }
+
+  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .project { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 20px; }
+  .project p { margin: 6px 0 0; color: var(--muted); font-size: .95rem; }
+
+  .contact-list { list-style: none; padding: 0; margin: 0; }
+  .contact-list li { margin-bottom: 8px; }
+
+  footer { border-top: 1px solid var(--line); padding: 24px 0; color: var(--muted); font-size: .9rem; }
+
+  @media (max-width: 700px) {
+    .hero .wrap { grid-template-columns: 1fr; text-align: left; }
+    .photo { width: 140px; height: 140px; }
+    h1 { font-size: 2rem; }
+    nav a { margin: 0 14px 0 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top">Prachi</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <!-- Replace photo.jpg with your own photo (same file name) -->
+      <img class="photo" src="photo.jpg" alt="Portrait of Prachi" onerror="this.style.visibility='hidden'">
+      <div>
+        <h1>Prachi</h1>
+        <p class="role">MBA Business Analytics | Lovely Professional University</p>
+        <p class="intro">Aspiring business analyst who turns data into clear, decision-ready insight using Excel, SQL and Power BI.</p>
+        <a class="btn" href="#projects">View projects</a>
+        <a class="btn alt" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p>I am pursuing an MBA in Business Analytics at Lovely Professional University (2026&ndash;2028), following a B.Com. My coursework covers statistics, business intelligence, reporting and financial analysis. Alongside my studies, I have run my own freelance makeup and nail artist business since 2020, which has taught me client handling, planning and accountability.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <h2>Education</h2>
+      <div class="entry">
+        <h3>MBA, Business Analytics</h3>
+        <p class="meta">Lovely Professional University &middot; 2026&ndash;2028</p>
+      </div>
+      <div class="entry">
+        <h3>B.Com</h3>
+        <p class="meta">Hans Raj Mahila Maha Vidyalaya, Jalandhar &middot; 2023&ndash;2026</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>Data Analysis &amp; Interpretation</li>
+        <li>Advanced Excel</li>
+        <li>SQL</li>
+        <li>Power BI</li>
+        <li>Statistics for Business Analytics</li>
+        <li>Business Intelligence &amp; Reporting</li>
+      </ul>
+      <p class="meta" style="margin-top:20px">Languages: English, Hindi, Punjabi</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Academic projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Financial Ratio Analysis: Ujaas Energy</h3>
+          <p>Compared the company with a competitor using ratio analysis, presented as a report and slide deck for Financial Reporting, Statements &amp; Analysis.</p>
+        </article>
+        <article class="project">
+          <h3>Annual Report Analysis</h3>
+          <p>Group assignment for Corporate Finance, analysing a company's annual report and presenting the findings.</p>
+        </article>
+        <article class="project">
+          <h3>Microsoft Copilot Rollout Decision</h3>
+          <p>Case study for Generative AI for Business Decision Making, evaluating an enterprise Copilot rollout in an Excel decision sheet.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <div class="entry">
+        <h3>Founder, Freelance Makeup &amp; Nail Artist</h3>
+        <p class="meta">2020 &ndash; Present</p>
+        <p>Run an independent beauty business end to end: client communication, scheduling, pricing and service delivery.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <!-- Replace the placeholders below with your real details -->
+        <li>Email: <a href="mailto:your-email@example.com">your-email@example.com</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/your-profile">linkedin.com/in/your-profile</a></li>
+        <li>GitHub: <a href="https://github.com/your-username">github.com/your-username</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Prachi. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
